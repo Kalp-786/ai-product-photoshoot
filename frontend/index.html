@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>📸 AI Product Photoshoot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>✨ AI Product Photoshoot Studio</h1>
+
+    <div class="upload-section">
+      <label>Upload Your Product (e.g., dress, bag, gadget):</label>
+      <input type="file" id="productImage" accept="image/*" />
+    </div>
+
+    <div class="prompt-section">
+      <label>Describe the Scene:</label>
+      <textarea id="prompt" rows="3" placeholder="A model wearing this dress on a beach at sunset, cinematic lighting, 4K"></textarea>
+    </div>
+
+    <div class="ratio-section">
+      <label>Aspect Ratio:</label>
+      <select id="ratio">
+        <option value="1:1">Square (1:1)</option>
+        <option value="16:9">Landscape (16:9)</option>
+        <option value="9:16">Portrait (9:16)</option>
+        <option value="4:3">TV / Photo (4:3)</option>
+        <option value="3:2">Classic (3:2)</option>
+      </select>
+    </div>
+
+    <button id="generateBtn">🎨 Generate Image</button>
+
+    <div id="loading" class="hidden">⏳ Generating your image... (10-20 sec)</div>
+
+    <div class="output" id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
